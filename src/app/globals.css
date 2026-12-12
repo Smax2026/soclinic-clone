@@ -12,6 +12,86 @@ html:root {
   --page-title-display: block;
 }
 
+/* Cookie banner. Reject and Accept are styled identically so neither choice is nudged. */
+.so-cookie {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  border-radius: 12px;
+  background: #1E2A50;
+  color: #fff;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  font-family: "Manrope", system-ui, -apple-system, sans-serif;
+}
+.so-cookie .so-cookie__text {
+  flex: 1;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.so-cookie .so-cookie__text a {
+  color: #fff;
+  text-decoration: underline;
+}
+.so-cookie .so-cookie__actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 12px;
+}
+.so-cookie .so-cookie__btn,
+.so-cookie .so-cookie__btn:hover,
+.so-cookie .so-cookie__btn:focus {
+  min-width: 96px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border: 1px solid #fff;
+  border-radius: 999px;
+  background: #fff;
+  color: #1E2A50;
+  font: 600 15px/1.2 "Manrope", system-ui, -apple-system, sans-serif;
+  cursor: pointer;
+}
+.so-cookie .so-cookie__btn:hover {
+  background: #ecdbd4;
+  border-color: #ecdbd4;
+}
+.so-cookie .so-cookie__btn:focus-visible {
+  outline: 2px solid #ecdbd4;
+  outline-offset: 2px;
+}
+button.so-cookie-settings,
+button.so-cookie-settings:hover,
+button.so-cookie-settings:focus {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  text-transform: none;
+  cursor: pointer;
+}
+@media (max-width: 767px) {
+  .so-cookie {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    padding: 16px;
+  }
+  .so-cookie .so-cookie__btn {
+    flex: 1;
+  }
+}
+
+
 /* "Enter your email to download" popup on /resources (components/ResourceDownloads.tsx). */
 .sc-modal-overlay {
   position: fixed;

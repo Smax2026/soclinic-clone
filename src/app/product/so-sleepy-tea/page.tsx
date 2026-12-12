@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageShell from "@/components/PageShell";
 import SiteHeader from "@/components/SiteHeader";
 import ProductSoSleepyTeaContent from "@/content/product__so-sleepy-tea";
 
-export const metadata: Metadata = { title: "SO Sleepy Tea – SO Clinic" };
+export const metadata: Metadata = pageMetadata("/product/so-sleepy-tea");
 
 export default function Page() {
   return (

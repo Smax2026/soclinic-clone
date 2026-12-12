@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageShell from "@/components/PageShell";
 import SiteHeader from "@/components/SiteHeader";
 import AboutUsContent from "@/content/about-us";
 
-export const metadata: Metadata = { title: "About Us – SO Clinic" };
+export const metadata: Metadata = pageMetadata("/about-us");
 
 export default function Page() {
   return (

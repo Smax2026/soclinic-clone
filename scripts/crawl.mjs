@@ -7,7 +7,7 @@ const ORIGIN = "https://soclinic.uk";
 const PAGES = [
   "/", "/about-us/", "/services/", "/packages/", "/our-approach/", "/products/",
   "/contact-us/", "/testimonials/", "/blog/", "/shop/", "/cart/", "/checkout/",
-  "/my-account/", "/shop-page/", "/our-team/", "/resources/", "/get-discount/",
+  "/my-account/", "/shop-page/", "/resources/", "/get-discount/",
   "/privacy-policy/",
   "/how-to-build-a-smoothie-to-fight-inflammation/",
   "/top-tips-for-gut-health-from-nutritionists/",

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageShell from "@/components/PageShell";
 import SiteHeaderPost from "@/components/SiteHeaderPost";
 import WhyDoWeStartWithLiverSupportInOurClinicContent from "@/content/why-do-we-start-with-liver-support-in-our-clinic";
 
-export const metadata: Metadata = { title: "Why do we start with liver support in our clinic? – SO Clinic" };
+export const metadata: Metadata = pageMetadata("/why-do-we-start-with-liver-support-in-our-clinic");
 
 export default function Page() {
   return (

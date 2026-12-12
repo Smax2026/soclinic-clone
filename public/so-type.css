@@ -1,0 +1,226 @@
+/* SO Clinic typography layer. Loaded after wp.css so it wins over the generated Elementor rules,
+   which set fonts per element with high specificity — hence the !important on the overrides below.
+   Headings: Playfair Display. Everything else (body, navigation, buttons): Manrope. */
+
+:root {
+  --so-font-heading: "Playfair Display", Georgia, serif;
+  --so-font-body: "Manrope", system-ui, -apple-system, sans-serif;
+}
+
+/* Base for the plain WordPress/WooCommerce templates (blog posts, shop, privacy, cart…),
+   which otherwise fall back to Times New Roman. */
+body {
+  font-family: var(--so-font-body);
+}
+body :where(p, li, td, th, label, input, textarea, select, blockquote) {
+  font-family: var(--so-font-body);
+}
+body :where(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--so-font-heading);
+  font-weight: 500;
+  line-height: 1.2;
+}
+body :where(h1:not(.elementor-heading-title)) { font-size: clamp(36px, 4.5vw, 52px); }
+body :where(h2:not(.elementor-heading-title)) { font-size: clamp(28px, 3.2vw, 36px); }
+body :where(h3:not(.elementor-heading-title)) { font-size: clamp(20px, 2vw, 24px); }
+body :where(h4:not(.elementor-heading-title)) { font-size: 20px; }
+body :where(.entry-content p, .page-content p, .entry-content li, .page-content li) {
+  font-size: 18px;
+  line-height: 1.6;
+}
+body :where(.entry-content h2, .page-content h2) { margin-top: 1.6em; }
+body :where(.entry-content h3, .page-content h3) { margin-top: 1.2em; }
+body :where(.entry-content, .page-content) {
+  max-width: 72ch;
+}
+.woocommerce-loop-product__title { font-size: 20px !important; }
+.comment-reply-title { font-size: 24px !important; }
+
+/* Heading scale: one size per level everywhere, and one style — upright, medium weight, no forced case. */
+.so-h1,
+.so-h2,
+.so-h3,
+.elementor-post__title {
+  font-weight: 500 !important;
+  font-style: normal !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+.so-h1 {
+  font-family: var(--so-font-heading) !important;
+  font-size: clamp(36px, 4.5vw, 52px) !important;
+  line-height: 1.15 !important;
+}
+.so-h2 {
+  font-family: var(--so-font-heading) !important;
+  font-size: clamp(28px, 3.2vw, 36px) !important;
+  line-height: 1.2 !important;
+}
+.so-h3,
+.elementor-post__title {
+  font-family: var(--so-font-heading) !important;
+  font-size: clamp(20px, 2vw, 24px) !important;
+  line-height: 1.3 !important;
+}
+
+/* Body copy: text that used to be marked up as headings, plus Elementor text-editor blocks. */
+.elementor-widget-text-editor {
+  font-family: var(--so-font-body) !important;
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+  max-width: 70ch !important;
+}
+.so-body {
+  font-family: var(--so-font-body) !important;
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  max-width: 70ch;
+}
+.so-body--center {
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 767px) {
+  .so-body,
+  .elementor-widget-text-editor { font-size: 17px !important; }
+}
+
+/* Small heading-widget labels that Elementor left in Roboto/Inter (footer, "see all", coupon codes). */
+.elementor-element-b266628 .elementor-heading-title,
+.elementor-element-caaaaf6 .elementor-heading-title,
+.elementor-element-4f83ba6 .elementor-heading-title,
+.elementor-element-9dbcc6b .elementor-heading-title,
+.elementor-element-ea5d838 .elementor-heading-title,
+.elementor-element-d6b8b59 .elementor-heading-title {
+  font-family: var(--so-font-body) !important;
+}
+.elementor-element-35ec4a3 .elementor-heading-title {
+  font-family: var(--so-font-heading) !important;
+}
+
+/* Buttons: Manrope, semibold, sentence case. */
+.elementor-button,
+.elementor-post__read-more,
+.woocommerce .button,
+.woocommerce button.button,
+.woocommerce input.button,
+input[type="submit"],
+button[type="submit"] {
+  font-family: var(--so-font-body) !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  letter-spacing: 0.01em !important;
+}
+
+/* Navigation: Manrope throughout, including dropdowns and the mobile menu. */
+.elementor-nav-menu a,
+.elementor-nav-menu--dropdown a {
+  font-family: var(--so-font-body) !important;
+}
+.elementor-nav-menu .sub-menu a,
+.elementor-nav-menu--dropdown a {
+  font-size: 15px !important;
+}
+
+/* Blog articles written for the new site (e.g. the eczema diet post). */
+.so-article .page-header .entry-title { margin-bottom: 0.3em; }
+.so-article__meta {
+  font-family: var(--so-font-body);
+  font-size: 15px;
+  color: #5b6178;
+  margin: 0 0 1.5em;
+}
+.so-article__image { margin: 0 0 1.8em; }
+.so-article__image img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+.so-article .page-content ol { padding-left: 1.4em; }
+.so-article .page-content li { margin-bottom: 0.5em; }
+.so-article__signoff { margin-top: 2em; }
+.so-article__disclaimer {
+  font-size: 15px !important;
+  color: #5b6178;
+  border-top: 1px solid #ECDBD4;
+  padding-top: 1.2em;
+  margin-top: 2em;
+}
+.so-references {
+  margin: 2em 0 3em;
+  border: 1px solid #ECDBD4;
+  border-radius: 10px;
+  padding: 0.9em 1.2em;
+  background: #fbf6f4;
+}
+.so-references summary {
+  cursor: pointer;
+  font-family: var(--so-font-body);
+  font-weight: 600;
+  font-size: 17px;
+  color: #1E2A50;
+}
+.so-references summary span { font-weight: 400; color: #5b6178; font-size: 15px; }
+.so-references ol { margin-top: 1em; }
+.so-references li {
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+  overflow-wrap: anywhere;
+}
+.so-references a { color: #1E2A50; text-decoration: underline; }
+#eczema-programme { scroll-margin-top: 140px; }
+
+/* Home page: signature name links to Shany's ANP profile */
+.so-profile-link, .elementor .elementor-heading-title a.so-profile-link { color: inherit !important; text-decoration: underline !important; text-underline-offset: 3px; }
+.elementor .elementor-heading-title a.so-profile-link:hover { color: #1E2A50 !important; }
+
+/* Packages: GLP-1 Support Programme */
+.so-glp1-para { margin-top: 14px !important; }
+.so-glp1-note { font-size: 15px; color: inherit; opacity: 0.85; margin-top: 18px; font-style: italic; }
+#glp1-programme, #migraine-programme { scroll-margin-top: 140px; }
+
+/* Consistency fixes (2026-11-24 font audit) */
+/* Footer quick links: same font as the main menu */
+footer .elementor-icon-list-text,
+[data-elementor-type="footer"] .elementor-icon-list-text {
+  font-family: var(--so-font-body) !important;
+}
+/* Blog cards: same heading weight as every other heading */
+.elementor-post__title a { font-weight: 500 !important; }
+/* Testimonials: quote text like body text, client name like other small headings */
+.ue_testimonial_item .ue-text {
+  font-family: var(--so-font-body) !important;
+  font-size: 18px !important;
+  line-height: 1.6 !important;
+}
+.ue_testimonial_item .ue_title {
+  font-family: var(--so-font-heading) !important;
+  font-size: clamp(20px, 2vw, 24px) !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+}
+/* Home: name and credentials under Shany's photo, same style as other small headings */
+.elementor-element-f41fb1c .elementor-heading-title {
+  font-family: var(--so-font-heading) !important;
+  font-size: clamp(20px, 2vw, 24px) !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+}
+/* Contact cards: phone number and email easier to read */
+.elementor-element-fe91ff6 .elementor-heading-title,
+.elementor-element-7dec178 .elementor-heading-title {
+  font-size: 18px !important;
+}
+
+/* Services: GLP-1 section photo keeps its proportions */
+#glp1support img { object-fit: cover; }
+
+/* Packages: top-align both columns so the package title and "Includes" line up (2026-11-28) */
+.elementor-185 .e-con-inner > .e-con > .e-con { justify-content: flex-start !important; }

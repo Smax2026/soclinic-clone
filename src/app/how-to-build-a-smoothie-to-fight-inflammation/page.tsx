@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageShell from "@/components/PageShell";
 import SiteHeaderPost from "@/components/SiteHeaderPost";
 import HowToBuildASmoothieToFightInflammationContent from "@/content/how-to-build-a-smoothie-to-fight-inflammation";
 
-export const metadata: Metadata = { title: "How to build a smoothie to fight inflammation? – SO Clinic" };
+export const metadata: Metadata = pageMetadata("/how-to-build-a-smoothie-to-fight-inflammation");
 
 export default function Page() {
   return (

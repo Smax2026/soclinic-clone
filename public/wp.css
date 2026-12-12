@@ -10362,9 +10362,7 @@ html{line-height:1.15;-webkit-text-size-adjust:100%}*,:after,:before{box-sizing:
 
 /* inline:wp-custom-css */
 
-* {
-    font-family: "Times New Roman", Times, serif;
-}
+/* removed: catch-all `* { font-family: "Times New Roman" }` — fonts are set in so-type.css */
 /* Restore WooCommerce star rating for Hello Elementor */
 .woocommerce .star-rating::before {
     content: "\73\73\73\73\73";

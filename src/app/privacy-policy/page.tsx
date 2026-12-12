@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageShell from "@/components/PageShell";
 import SiteHeader from "@/components/SiteHeader";
 import PrivacyPolicyContent from "@/content/privacy-policy";
 
-export const metadata: Metadata = { title: "Privacy Policy – SO Clinic" };
+export const metadata: Metadata = pageMetadata("/privacy-policy");
 
 export default function Page() {
   return (

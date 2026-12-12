@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageShell from "@/components/PageShell";
 import SiteHeaderPost from "@/components/SiteHeaderPost";
 import TopTipsForGutHealthFromNutritionistsContent from "@/content/top-tips-for-gut-health-from-nutritionists";
 
-export const metadata: Metadata = { title: "Top Tips for Gut Health from Nutritionists – SO Clinic" };
+export const metadata: Metadata = pageMetadata("/top-tips-for-gut-health-from-nutritionists");
 
 export default function Page() {
   return (
