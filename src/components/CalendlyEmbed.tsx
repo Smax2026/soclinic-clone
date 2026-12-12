@@ -5,7 +5,7 @@ export default function CalendlyEmbed() {
   return (
     <div className="calendly-embed" style={{ width: "100%" }}>
       <iframe
-        title="Book a 30-minute discovery call"
+        title="Book a free 15-minute discovery call"
         src={`${CALENDLY_URL}?hide_gdpr_banner=1`}
         width="100%"
         height="780"

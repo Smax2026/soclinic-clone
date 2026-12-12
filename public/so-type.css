@@ -224,3 +224,12 @@ footer .elementor-icon-list-text,
 
 /* Packages: top-align both columns so the package title and "Includes" line up (2026-11-28) */
 .elementor-185 .e-con-inner > .e-con > .e-con { justify-content: flex-start !important; }
+
+/* Tables and bullet lists inside blog posts */
+.so-article .page-content ul { padding-left: 1.4em; margin-bottom: 1.2em; }
+.so-table-wrap { overflow-x: auto; margin: 0 0 1.6em; }
+.so-article .so-table { width: 100%; margin: 0; border-collapse: collapse; }
+.so-article .so-table th,
+.so-article .so-table td { padding: 12px 14px; border: 1px solid #d9dbe3; text-align: left; vertical-align: top; background: transparent; }
+.so-article .so-table thead th { background: #1E2A50; color: #fff; }
+.so-article .so-table tbody th { font-weight: 600; }

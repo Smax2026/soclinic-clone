@@ -73,6 +73,11 @@ const PAGES: Record<string, { title: string; description: string; index?: false 
     title: "Privacy Policy | SO Clinic",
     description: "How SO Clinic collects, uses and protects your personal and health information, and your rights under UK data protection law.",
   },
+  "/eczema-triggers-in-adults": {
+    title: "Eczema Triggers: Stress, Hormones, Food & More | SO Clinic",
+    description:
+      "What causes eczema to flare up in adults? A skin nutritionist explains common eczema triggers, from stress and hormones to dairy, gluten and sugar.",
+  },
   "/eczema-diet-foods-that-support-skin-and-common-triggers": {
     title: "Eczema Diet: Helpful Foods & Common Triggers | SO Clinic",
     description:

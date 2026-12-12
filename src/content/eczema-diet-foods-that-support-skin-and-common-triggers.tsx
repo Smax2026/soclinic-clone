@@ -14,7 +14,7 @@ const articleSchema = {
     "What does research say about eczema and food? A skin nutritionist explains which foods may support your skin and which ones can trigger flare-ups.",
   image: `${SITE_URL}${IMAGE}`,
   datePublished: "2026-11-23",
-  dateModified: "2026-11-23",
+  dateModified: "2026-12-12",
   inLanguage: "en-GB",
   mainEntityOfPage: `${SITE_URL}${SLUG}`,
   author: {
@@ -93,7 +93,7 @@ export default function EczemaDietContent() {
         <p><strong>Try:</strong> pumpkin seeds, chickpeas, lentils, eggs, beef and cashews.</p>
 
         <h2>Foods that can trigger eczema</h2>
-        <p>A trigger is something that makes symptoms worse in a particular person. These are the foods most often linked with eczema flare-ups in research, but <strong>they won't affect everyone</strong>.</p>
+        <p>A trigger is something that makes symptoms worse in a particular person. These are the foods most often linked with eczema flare-ups in research, but <strong>they won't affect everyone</strong>. For triggers beyond food, such as stress, hormones and the weather, read my guide to <a href="/eczema-triggers-in-adults/">eczema triggers in adults</a>.</p>
 
         <h3>1. Food allergies and pollen-related reactions</h3>
         <p>In adults, the foods most often involved in allergy are <strong>shellfish, fish, peanuts and tree nuts</strong>. A reaction usually appears within minutes to a couple of hours (itching, hives, swelling or tummy symptoms), and it can also show up as a worsening of eczema.</p>
@@ -113,7 +113,7 @@ export default function EczemaDietContent() {
 
         <h2>Should you try an elimination diet for eczema?</h2>
         <p>Cutting out foods without guidance is one of the most common things people with eczema try. Research suggests it's rarely worth it on its own.</p>
-        <p>A 2022 review of 10 trials found that elimination diets led to only a <strong>slight, possibly unimportant</strong> improvement in eczema for most people. The authors also warned that removing foods without good reason may <strong>increase the risk of developing a true food allergy</strong>, and it can lead to missing nutrients.</p>
+        <p>A 2022 review of 10 trials, mostly in young children, found that elimination diets led to only a <strong>slight, possibly unimportant</strong> improvement in eczema. The authors also warned that removing foods without good reason may <strong>increase the risk of developing a true food allergy</strong>, and it can lead to missing nutrients.</p>
         <p>A safer approach is to:</p>
         <ol>
           <li><strong>Keep a food and symptom diary</strong> for 4–6 weeks, noting what you eat, your stress, sleep, the weather and new skin care products.</li>
